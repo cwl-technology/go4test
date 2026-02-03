@@ -15,6 +15,7 @@ import Footer from "@/_component/Footer";
 import { Search, CheckCircle2, ChevronDown } from "lucide-react";
 import * as Accordion from "@radix-ui/react-accordion";
 import { homeFaqData, internationalGetaways, domesticTrips, HomePageDeal } from "@/_utils/store";
+import { cloudFrontUrl } from "@/_utils/api";
 
 export default function Home() {
   return (
@@ -32,7 +33,8 @@ export default function Home() {
               loop
               playsInline
             >
-              <source src="/assets/img/hero.mp4" type="video/mp4" />
+              {/* <source src="/assets/img/hero.mp4" type="video/mp4" /> */}
+              <source src={`${cloudFrontUrl}/assets/images/hero.mp4`} type="video/mp4" />
             </video>
 
             {/* Overlay */}
